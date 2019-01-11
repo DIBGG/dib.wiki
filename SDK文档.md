@@ -1,4 +1,4 @@
-# DIB.GG 接口SDK封装
+# composer接口SDK封装
 SDK for DIB-An open, reliable and decentralized gaming-items platform
 
 ## Usage
