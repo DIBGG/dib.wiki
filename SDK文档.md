@@ -9,7 +9,7 @@ SDK for DIB-An open, reliable and decentralized gaming-items platform
 <?php
 use dib\DIB;;
 
-//用户accesstoken
+//用户ak
 $ak='dfsfdfg2332';
 
 $dib=new DIB($ak);
