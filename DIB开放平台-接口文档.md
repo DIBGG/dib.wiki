@@ -4,7 +4,7 @@
 
 1. Rigist an account on https://dib.gg；
 2. Apply an AccessKey to reading public data;
-3. Create your own key pair, and ；
+3. Create your own key pair;
 
 Your key pair is similar to ethereum account, you can use [this tools](https://github.com/MyEtherWallet/VanityEth) to create an account(private key and public key).
 
