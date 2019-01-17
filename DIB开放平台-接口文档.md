@@ -277,7 +277,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"getTransactionByHash","params":[
 ***
 
 #### cancelTransaction
-cancel the transaction info by hash
+cancel the transaction by hash
 
 ##### Parameters
 
