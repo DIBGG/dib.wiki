@@ -171,14 +171,16 @@ send a signed transaction, send items to user or pull items from others
 
 - The Action object
   - `action`: `DATA`, set to 'transfer' when you are sending items to others or 'transferFrom' when you wish pull items from someone .
-  - `address`: `DATA`, 20 Bytes - The address the transaction is directed to.
+  - `from`: `DATA`, 20 Bytes - The address the transaction is directed from.
+  - `to`: `DATA`, 20 Bytes - The address the transaction is directed to.
   - `item_code`: `DATA`  - a list of item code to transfer.
   - `item_value`: `QUANTITY`  - a list of item num to transfer, the value MUST keep the same order of `item_code`.
 
 ```
 actionData = {
 	"action": "transfer",
-	"address": "0x88d60210d5c690d7191957246706d1658157340e",
+	"from": "0x88d60210d5c690d7191957246706d1658157340e",
+	"to": "0x88d60210d5c690d7191957246706d1658157340f",
 	"item_code":  [
 		"E020401",
 		"E030304",
