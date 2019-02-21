@@ -314,8 +314,10 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cancelTransaction","params":['0x
 #### The callback notifications
 
 When the transaction status changes, will take the initiative to send the data to the specified url
+Please contact us configure the url for your project
 
 ##### Parameters
 
-`hash` - the hash of transaction
-`status` - the status of transaction, confirmed is 1,rejected is 2.
+1、`hash` - the hash of transaction
+
+2、`status` - the status of transaction, confirmed is 1,rejected is 2.
