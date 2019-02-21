@@ -251,6 +251,7 @@ params: [
 ##### Returns
 
 `object` - transaction info
+`logs`   - Judge the transaction status  through the value empty or "rejected"、"confirmed"
 
 ##### Example
 ```js
@@ -271,7 +272,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"getTransactionByHash","params":[
         "to": "dib.contract",
         "v": "0x25",
         "status": 1,
-        "logs": ['0x59ebeb90bc63057b6515673c3ecf9438e5058bca0f92585014eced636878c9a5'],
+        "logs": ['0x636f6e6669726d6564'],
   }
 }
 ```
@@ -307,3 +308,14 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cancelTransaction","params":['0x
   "result": {}
 }
 ```
+
+***
+
+#### The callback notifications
+
+When the transaction status changes, will take the initiative to send the data to the specified url
+
+##### Parameters
+
+`hash` - the hash of transaction
+`status` - the status of transaction, confirmed is 1,rejected is 2.
