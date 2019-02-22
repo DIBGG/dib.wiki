@@ -115,7 +115,7 @@ Returns the dib wallet account for the given steam user
 ##### Example
 ```js
 // Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"getAccountBySteamUID","params":['123'],"id":1}'
+curl -X POST --data '{"jsonrpc":"2.0","method":"getAccountBySteamUID","params":["123"],"id":1}'
 
 // Result
 {
@@ -142,7 +142,7 @@ Returns the item balance for the given user
 ##### Example
 ```js
 // Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"getBalance","params":['0x88d60210d5c690d7191957246706d1658157340e'],"id":1}'
+curl -X POST --data '{"jsonrpc":"2.0","method":"getBalance","params":["0x88d60210d5c690d7191957246706d1658157340e"],"id":1}'
 
 // Result
 {
@@ -222,7 +222,7 @@ params: [{
 ##### Example
 ```js
 // Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"sendRawTransaction","params":['0x88d60210d5c690d7191957'],"id":1}'
+curl -X POST --data '{"jsonrpc":"2.0","method":"sendRawTransaction","params":["0x88d60210d5c690d7191957"],"id":1}'
 
 // Result
 {
@@ -256,7 +256,7 @@ params: [
 ##### Example
 ```js
 // Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"getTransactionByHash","params":['0xa0f7ad19eefe473f4830ceb0ae9b4d5b779710ef414a7191aad977c209d4faa7'], "id":1}'
+curl -X POST --data '{"jsonrpc":"2.0","method":"getTransactionByHash","params":["0xa0f7ad19eefe473f4830ceb0ae9b4d5b779710ef414a7191aad977c209d4faa7"], "id":1}'
 
 // Result
 {
@@ -299,7 +299,7 @@ params: [
 ##### Example
 ```js
 // Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"cancelTransaction","params":['0xa0f7ad19eefe473f4830ceb0ae9b4d5b779710ef414a7191aad977c209d4faa7'], "id":1}'
+curl -X POST --data '{"jsonrpc":"2.0","method":"cancelTransaction","params":["0xa0f7ad19eefe473f4830ceb0ae9b4d5b779710ef414a7191aad977c209d4faa7"], "id":1}'
 
 // Result
 {
