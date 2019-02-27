@@ -279,37 +279,6 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"getTransactionByHash","params":[
 
 ***
 
-#### cancelTransaction
-cancel the transaction by hash
-
-##### Parameters
-
-1. `DATA`, 32 Bytes - hash of a transaction
-
-```js
-params: [
-   "0x88df016429689c079f3b2f6ad39fa052532c56795b733da78a91ebe6a713944b"
-]
-```
-
-##### Returns
-
-`object` -  info
-
-##### Example
-```js
-// Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"cancelTransaction","params":["0xa0f7ad19eefe473f4830ceb0ae9b4d5b779710ef414a7191aad977c209d4faa7"], "id":1}'
-
-// Result
-{
-  "id": 1,
-  "jsonrpc": "2.0",
-  "result": {}
-}
-```
-
-***
 
 #### The callback notifications
 
