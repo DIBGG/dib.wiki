@@ -290,3 +290,22 @@ Please contact us configure the url for your project
 1、`hash` - the hash of transaction
 
 2、`status` - the status of transaction, confirmed is 1,rejected is 2.
+
+---
+
+
+## Error Code
+
+Code | info
+---|---
+4001 | AccessKey error
+4011 | 装备不存在
+4012 | 可用装备数量不足
+4013 | 订单不存在
+4014 | nonce repeated
+4015 | 目标地址不存在
+4016 | 账户不存在或未绑定steam
+4017 | 交易创建失败
+4018 | 装备编号错误
+4020 | 加密签名错误
+5000 | Server error
