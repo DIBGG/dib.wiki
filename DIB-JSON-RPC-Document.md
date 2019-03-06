@@ -299,7 +299,6 @@ Please contact us configure the url for your project
 Code | info
 ---|---
 4001 | AccessKey error
-4011 | 装备不存在
 4012 | 可用装备数量不足
 4013 | 订单不存在
 4014 | nonce repeated
