@@ -282,14 +282,25 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"getTransactionByHash","params":[
 
 #### The callback notifications
 
-When the transaction status changes, will take the initiative to send the data to the specified url
+When the transaction status changes, will take the initiative to post the data to the specified url
 Please contact us configure the url for your project
 
 ##### Parameters
 
-1、`hash` - the hash of transaction
-
-2、`status` - the status of transaction, confirmed is 1,rejected is 2.
+```
+{
+        "from": "0xa331e3af29f2855dcc3ad74d4ad54c773778b3ac",
+        "hash": "0xa0f7ad19eefe473f4830ceb0ae9b4d5b779710ef414a7191aad977c209d4faa7",
+        "data": "0xa9059cbb00000000000000fa4b5be3f2f84f56703c42eb22142744e95a2c58000000000000000000003c1096c1907cd00000",
+        "nonce": "0x3",
+        "r": "0x8dbebde4ef2c9f5f9b6ad8e0e09acd6e7b8357b50cacfea806ce42daeef33a09",
+        "s": "0x61d47a98065d3170500a61e26f30fcf14a4bc99bba9545ace2b229def347b941",
+        "to": "dib.contract",
+        "v": "0x25",
+        "status": 1,
+        "logs": ['0x636f6e6669726d6564'],
+  }
+```
 
 ---
 
