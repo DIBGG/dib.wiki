@@ -2,7 +2,7 @@
 
 ## Preparation Work
 
-1. Rigist an account on https://dib.gg；
+1. Rigist an account on https://www.dib.sg；
 2. Apply an AccessKey to reading public data;
 3. Create your own key pair;
 
@@ -12,7 +12,7 @@ Your key pair is similar to ethereum account, you can use [this tools](https://g
 
 ### API HOST
 
-*https://open.dib.gg/v1/*
+*https://api.dib.sg/v1/*
 
 ### API Format Explained
 All api this JSON-RPC 2.0 format，so the request header `Content-Type` is `application/json`, and the body is json object：
