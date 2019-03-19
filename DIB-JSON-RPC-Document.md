@@ -329,51 +329,6 @@ Please contact us configure the url for your project
   }
 ```
 
-
-#### getTransactionByNonce
-
-query the transaction info by wallet address and nonce
-
-##### Parameters
-
-1. DATA, 20 Bytes - wallet address.
-2. QUANTITY - The nonce value.
-
-```js
-params: [
-   "0x88d60210d5c690d7191957246706d1658157340e",
-   "0x5c8e4dfb"
-]
-```
-##### Returns
-
-`object` - transaction info
-`logs`   - Judge the transaction status  through the value empty or "rejected"、"confirmed"
-
-##### Example
-```js
-// Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"getTransactionByNonce","params":["0x88d60210d5c690d7191957246706d1658157340e", "0x5c8e4dfb"], "id":1}'
-
-// Result
-{
-  "id": 1,
-  "jsonrpc": "2.0",
-  "result": {
-        "from": "0xa331e3af29f2855dcc3ad74d4ad54c773778b3ac",
-        "hash": "0xa0f7ad19eefe473f4830ceb0ae9b4d5b779710ef414a7191aad977c209d4faa7",
-        "data": "0xa9059cbb000000000000000000000000fa4b5be3f2f84f56703c42eb22142744e95a2c5800000000000000000000000000000000000000000000003c1096c1907cd00000",
-        "nonce": "0x3",
-        "r": "0x8dbebde4ef2c9f5f9b6ad8e0e09acd6e7b8357b50cacfea806ce42daeef33a09",
-        "s": "0x61d47a98065d3170500a61e26f30fcf14a4bc99bba9545ace2b229def347b941",
-        "to": "dib.contract",
-        "v": "0x25",
-        "status": 1,
-        "logs": ['0x636f6e6669726d6564'],
-  }
-}
-```
-
 ---
 
 
