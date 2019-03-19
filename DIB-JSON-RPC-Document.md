@@ -331,7 +331,7 @@ Please contact us configure the url for your project
 
 
 ## getTransactionByNonce
-filter transactions for a given wallet address and nonce
+query the transaction info by wallet address and nonce
 
 **Parameters**
 DATA, 20 Bytes - wallet address.
@@ -342,9 +342,10 @@ params: [
    "0x5c8e4dfb"
 ]
 
-**Returns**
-transaction objects from given nonce
-array max size: 100
+##### Returns
+
+`object` - transaction info
+`logs`   - Judge the transaction status  through the value empty or "rejected"、"confirmed"
 
 **Example**
 
