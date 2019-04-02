@@ -12,7 +12,7 @@ Your key pair is similar to ethereum account, you can use [this tools](https://g
 
 ### API HOST
 
-*https://api.dib.sg/v1/*
+*https://api.dib.gg/v1/*
 
 ### API Format Explained
 All api this JSON-RPC 2.0 format，so the request header `Content-Type` is `application/json`, and the body is json object：
