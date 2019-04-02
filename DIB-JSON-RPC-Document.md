@@ -2,7 +2,7 @@
 
 ## Preparation Work
 
-1. Rigist an account on https://www.dib.sg；
+1. Rigist an account on https://www.dib.gg；
 2. Apply an AccessKey to reading public data;
 3. Create your own key pair;
 
