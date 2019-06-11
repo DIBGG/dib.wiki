@@ -337,13 +337,13 @@ Please contact us configure the url for your project
 Code | info
 ---|---
 4001 | AccessKey error
-4012 | 可用装备数量不足
-4013 | 订单不存在
+4012 | Insufficient amount of equipment available
+4013 | transanction not exists
 4014 | nonce repeated
-4015 | 目标地址不存在
-4016 | 账户不存在或未绑定steam
-4017 | 交易创建失败
-4018 | 装备编号错误
-4020 | 加密签名错误
-4021 | 数量超出单次限额
+4015 | address not exists
+4016 | account is invalid or not bind steam openid
+4017 | transaction send failed
+4018 | the item code is wrong
+4020 | signature is invalid 
+4021 | The quantity exceeds the single limit
 5000 | Server error
