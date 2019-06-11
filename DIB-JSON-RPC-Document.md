@@ -67,7 +67,7 @@ none
 ##### Example
 ```js
 // Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"getItemTypes","params":[],"id":1}'
+curl -X POST --data '{"jsonrpc":"2.0","method":"getItemTypes","params":["en"],"id":1}'
 
 // Result
 {
