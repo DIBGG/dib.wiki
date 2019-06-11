@@ -88,6 +88,8 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"getItemTypes","params":[],"id":1
             "sub_levels": [{
                 "code": "E010101",
                 "name": "Claw Dagger Level 1",
+                "level": 1,
+                "quality": 1,
                 "image": "https://static-gg.624game.com/equips/types/dagger.png",
                 "intro": "rusty claw dagger",
                 "total_supply": 300,
