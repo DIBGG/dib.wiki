@@ -3,10 +3,10 @@
 ## Preparation Work
 
 1. Rigist an account on https://www.dib.gg；
-2. Apply an AccessKey to reading public data;
-3. Create your own key pair;
+2. Apply an AccessKey from DIB official for reading public data;
+3. Create your own key pair to send transactions;
 
-Your key pair is similar to ethereum account, you can use [this tools](https://github.com/MyEtherWallet/VanityEth) to create an account(private key and public key).
+Your own key pair is similar to ethereum account, you can use [this tools](https://github.com/MyEtherWallet/VanityEth) to create an account(private key and public key) and send your public key (wallet address) to DIB. 
 
 ## API Explained
 
