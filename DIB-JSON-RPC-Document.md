@@ -347,5 +347,7 @@ Code | info
 4017 | transaction send failed
 4018 | the item code is wrong
 4020 | signature is invalid 
-4021 | The quantity exceeds the single limit
+4021 | batch query num exceed 100
+4022 | input data error
+4023 | exist pending transaction
 5000 | Server error
