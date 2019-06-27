@@ -50,7 +50,7 @@ The examples also do not include the API `HOST` combination which must be the la
 Returns a list contains all items detail info and supply info
 
 ##### Parameters
-`language` - en-English;zh-Chinese
+`language` - en-English; zh-Chinese
 
 ##### Returns
 
