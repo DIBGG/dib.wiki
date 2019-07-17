@@ -394,4 +394,5 @@ Code | info
 4021 | batch query num exceed 100
 4022 | input data error
 4023 | exist pending transaction
+4024 | Transaction has already been processed
 5000 | Server error
