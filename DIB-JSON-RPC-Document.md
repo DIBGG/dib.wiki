@@ -369,7 +369,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"cancelTransaction","params":["0x
         "s": "0x61d47a98065d3170500a61e26f30fcf14a4bc99bba9545ace2b229def347b941",
         "to": "dib.contract",
         "v": "0x25",
-        "status": 0,
+        "status": 1,
         "logs": ['0x63616e63656c6564'],
   }
 }
